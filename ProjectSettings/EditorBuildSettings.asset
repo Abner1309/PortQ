@@ -6,19 +6,22 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/0-Homepage.unity
+    path: Assets/Scenes/Aa_Homepage.unity
     guid: 3aaf2095c8093f1d6a11ed2969542242
   - enabled: 1
-    path: Assets/Scenes/1-Profile.unity
+    path: Assets/Scenes/Ba_Profile.unity
     guid: b968b4314511d8ad28dac3bc2606e32e
   - enabled: 1
-    path: Assets/Scenes/2-StudentPage.unity
+    path: Assets/Scenes/Ca_CreateCharacter.unity
+    guid: 055208121732a08ecac5ee608a743a3f
+  - enabled: 1
+    path: Assets/Scenes/Da_StudentPage.unity
     guid: 9a170d9b9d2cd7d0b8a5b97f0e8b61f8
   - enabled: 1
-    path: Assets/Scenes/3-TeacherPage.unity
+    path: Assets/Scenes/Db_TeacherPage.unity
     guid: 4d36de6cdbeb8ff4f9f9b43fd4a6c1e2
   - enabled: 1
-    path: Assets/Scenes/4-Maze.unity
+    path: Assets/Scenes/Ea_LabyrinthOfStories.unity
     guid: 6abd6a56f3c0db804b69898c3aff786f
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
