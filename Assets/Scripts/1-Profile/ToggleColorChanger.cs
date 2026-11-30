@@ -1,6 +1,7 @@
 using UnityEngine;
 using UnityEngine.UI;
 
+[RequireComponent(typeof(ThemedColor))]
 public class ToggleColorChanger : MonoBehaviour
 {
     [SerializeField] private Toggle toggle;

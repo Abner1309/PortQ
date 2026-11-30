@@ -940,7 +940,6 @@ GameObject:
   m_Component:
   - component: {fileID: 300404277}
   - component: {fileID: 300404278}
-  - component: {fileID: 300404279}
   m_Layer: 5
   m_Name: Toggle-Maze
   m_TagString: Untagged
@@ -1021,22 +1020,6 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_IsOn: 1
---- !u!114 &300404279
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 300404276}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0062b3a6711aef559a8a7e4e1982af0a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  toggle: {fileID: 300404278}
-  backgroundImage: {fileID: 1749748389}
-  corDesmarcado: {r: 0.1254902, g: 0.11372549, b: 0.28235295, a: 1}
-  corMarcado: {r: 0.28235295, g: 0.26666668, b: 0.48235294, a: 1}
 --- !u!1 &303082458
 GameObject:
   m_ObjectHideFlags: 0
@@ -1791,7 +1774,6 @@ GameObject:
   m_Component:
   - component: {fileID: 542837523}
   - component: {fileID: 542837524}
-  - component: {fileID: 542837525}
   m_Layer: 5
   m_Name: Toggle-Tower
   m_TagString: Untagged
@@ -1872,22 +1854,6 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_IsOn: 0
---- !u!114 &542837525
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 542837522}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0062b3a6711aef559a8a7e4e1982af0a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  toggle: {fileID: 542837524}
-  backgroundImage: {fileID: 413724512}
-  corDesmarcado: {r: 0.1254902, g: 0.11372549, b: 0.28235295, a: 1}
-  corMarcado: {r: 0.28235295, g: 0.26666668, b: 0.48235294, a: 1}
 --- !u!1 &551167601
 GameObject:
   m_ObjectHideFlags: 0
@@ -4487,7 +4453,6 @@ GameObject:
   m_Component:
   - component: {fileID: 1210580574}
   - component: {fileID: 1210580575}
-  - component: {fileID: 1210580576}
   m_Layer: 5
   m_Name: Toggle-Appearances
   m_TagString: Untagged
@@ -4568,22 +4533,6 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_IsOn: 0
---- !u!114 &1210580576
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1210580573}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0062b3a6711aef559a8a7e4e1982af0a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  toggle: {fileID: 1210580575}
-  backgroundImage: {fileID: 1909850193}
-  corDesmarcado: {r: 0.1254902, g: 0.11372549, b: 0.28235295, a: 1}
-  corMarcado: {r: 0.28235295, g: 0.26666668, b: 0.48235294, a: 1}
 --- !u!1 &1217531675
 GameObject:
   m_ObjectHideFlags: 0
@@ -6555,7 +6504,6 @@ GameObject:
   m_Component:
   - component: {fileID: 1596733564}
   - component: {fileID: 1596733565}
-  - component: {fileID: 1596733566}
   m_Layer: 5
   m_Name: Toggle-Echos
   m_TagString: Untagged
@@ -6636,22 +6584,6 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_IsOn: 0
---- !u!114 &1596733566
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1596733563}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0062b3a6711aef559a8a7e4e1982af0a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  toggle: {fileID: 1596733565}
-  backgroundImage: {fileID: 788353717}
-  corDesmarcado: {r: 0.1254902, g: 0.11372549, b: 0.28235295, a: 1}
-  corMarcado: {r: 0.28235295, g: 0.26666668, b: 0.48235294, a: 1}
 --- !u!1 &1598512800
 GameObject:
   m_ObjectHideFlags: 0
@@ -7903,7 +7835,6 @@ GameObject:
   m_Component:
   - component: {fileID: 1745425349}
   - component: {fileID: 1745425350}
-  - component: {fileID: 1745425351}
   m_Layer: 5
   m_Name: Toggle-Concil
   m_TagString: Untagged
@@ -7984,22 +7915,6 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_IsOn: 0
---- !u!114 &1745425351
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1745425348}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0062b3a6711aef559a8a7e4e1982af0a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  toggle: {fileID: 1745425350}
-  backgroundImage: {fileID: 502305867}
-  corDesmarcado: {r: 0.1254902, g: 0.11372549, b: 0.28235295, a: 1}
-  corMarcado: {r: 0.28235295, g: 0.26666668, b: 0.48235294, a: 1}
 --- !u!1 &1749748386
 GameObject:
   m_ObjectHideFlags: 0
