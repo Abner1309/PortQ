@@ -638,6 +638,8 @@ GameObject:
   - component: {fileID: 392636111}
   - component: {fileID: 392636110}
   - component: {fileID: 392636109}
+  - component: {fileID: 392636113}
+  - component: {fileID: 392636112}
   m_Layer: 5
   m_Name: Background
   m_TagString: Untagged
@@ -692,7 +694,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 0.015686275, g: 0.007843138, b: 0.11372549, a: 1}
+  m_Color: {r: 0.12156863, g: 0.11764706, b: 0.21960784, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -717,6 +719,35 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 392636107}
   m_CullTransparentMesh: 1
+--- !u!114 &392636112
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 392636107}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 501afdf368dc5ae0fb83fb2f4e5b9477, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  token: 8
+--- !u!114 &392636113
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 392636107}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0062b3a6711aef559a8a7e4e1982af0a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  toggle: {fileID: 714343385}
+  tokenMarked: 19
+  tokenUnmarked: 8
+  themedColor: {fileID: 392636112}
 --- !u!1 &481307810
 GameObject:
   m_ObjectHideFlags: 0
@@ -1459,7 +1490,6 @@ GameObject:
   m_Component:
   - component: {fileID: 675455386}
   - component: {fileID: 675455387}
-  - component: {fileID: 675455388}
   m_Layer: 5
   m_Name: Teacher
   m_TagString: Untagged
@@ -1537,21 +1567,6 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_IsOn: 0
---- !u!114 &675455388
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 675455385}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0062b3a6711aef559a8a7e4e1982af0a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  toggle: {fileID: 675455387}
-  colorMarked: {fileID: 0}
-  colorUnmarked: {fileID: 0}
 --- !u!1 &714343383
 GameObject:
   m_ObjectHideFlags: 0
@@ -1562,7 +1577,6 @@ GameObject:
   m_Component:
   - component: {fileID: 714343384}
   - component: {fileID: 714343385}
-  - component: {fileID: 714343386}
   m_Layer: 5
   m_Name: Student
   m_TagString: Untagged
@@ -1640,21 +1654,6 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_IsOn: 1
---- !u!114 &714343386
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 714343383}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0062b3a6711aef559a8a7e4e1982af0a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  toggle: {fileID: 714343385}
-  colorMarked: {fileID: 0}
-  colorUnmarked: {fileID: 0}
 --- !u!1001 &798798148
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3667,6 +3666,8 @@ GameObject:
   - component: {fileID: 1906887160}
   - component: {fileID: 1906887159}
   - component: {fileID: 1906887158}
+  - component: {fileID: 1906887162}
+  - component: {fileID: 1906887161}
   m_Layer: 5
   m_Name: Background
   m_TagString: Untagged
@@ -3721,7 +3722,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 0.015686275, g: 0.007843138, b: 0.11372549, a: 1}
+  m_Color: {r: 0.12156863, g: 0.11764706, b: 0.21960784, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -3746,6 +3747,35 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1906887156}
   m_CullTransparentMesh: 1
+--- !u!114 &1906887161
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1906887156}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 501afdf368dc5ae0fb83fb2f4e5b9477, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  token: 8
+--- !u!114 &1906887162
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1906887156}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0062b3a6711aef559a8a7e4e1982af0a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  toggle: {fileID: 675455387}
+  tokenMarked: 19
+  tokenUnmarked: 8
+  themedColor: {fileID: 1906887161}
 --- !u!1 &1928756777
 GameObject:
   m_ObjectHideFlags: 0
