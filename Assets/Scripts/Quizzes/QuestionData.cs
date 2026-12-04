@@ -1,11 +1,29 @@
 using UnityEngine;
 using UnityEngine.UI;
 
-[CreateAssetMenu(menuName = "Quiz/Question")]
-public class QuestionData : ScriptableObject
+public abstract class QuestionData : ScriptableObject
 {
-    [TextArea] public string statement;
+    public string title;
+    public Sprite image;
+}
+
+[CreateAssetMenu(menuName = "Quiz/Choice")]
+public class ChoiceQuestion : QuestionData
+{
     public string[] options;
     public int correctIndex;
-    public Sprite Image;
 }
+
+[CreateAssetMenu(menuName = "Quiz/Compass")]
+public class CompassQuestion : QuestionData
+{
+    [Range(0, 360)] public float targetAngle;
+    public float tolerance = 15f;
+}
+
+[CreateAssetMenu(menuName = "Quiz/Sequence")]
+public class SequenceQuestion : QuestionData
+{
+    public string[] eventsInOrder;
+}
+
